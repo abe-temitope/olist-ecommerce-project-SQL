@@ -1,0 +1,5 @@
+Color Pallete:
+	#7B2525	rgb(123, 37, 37)   Wine
+	#BA6A4C rgb(186, 106, 76)    Burnt orange
+	#EEE0CC	rgb(238, 224, 204) Light Peach
+	#607456	rgb(96, 116, 86)   Green
