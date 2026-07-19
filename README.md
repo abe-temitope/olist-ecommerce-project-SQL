@@ -460,7 +460,7 @@ Segments products according to their revenue generation and customer demand.
 
 **Output**
 
-![Monthly Revenue Trend](reports/visuals/monthly_revenue_trend.png)
+![Monthly Revenue Trend](python/images/monthly_trends.png)
 
 ---
 
@@ -496,7 +496,7 @@ Segments products according to their revenue generation and customer demand.
 
 **Output**
 
-![Customer RFM Segments](reports/visuals/customer_rfm_segments.png)
+![Customer RFM Segments](python/images/customer_segmentation.png)
 
 ---
 
@@ -508,7 +508,7 @@ Segments products according to their revenue generation and customer demand.
 
 **Output**
 
-![Product Segmentation](reports/visuals/product_segmentation.png)
+![Product Segmentation](python/images/product_segmentation.png)
 
 ---
 
@@ -705,7 +705,7 @@ Provide executives with an overall view of business performance.
 
 ### Dashboard Preview
 
-![Executive Dashboard](dashboards/powerbi/images/executive_dashboard.png)
+![Executive Dashboard](dashboards/powerbi/images/executive.png)
 
 ---
 
