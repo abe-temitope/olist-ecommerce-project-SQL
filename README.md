@@ -1,52 +1,63 @@
 <p align="center">
-  <img src="assets/images/olist_banner.png" width="100%">
+  <img src="assets/images/olist_banner.png" width="100%" alt="Olist E-Commerce Business Intelligence and Customer Analytics Project">
 </p>
 
-
-
 <p align="center">
-  <img src="assets/images/bethrass_logo.png" width="120">
+  <img src="assets/images/bethrass_logo.png" width="140" alt="Bethrass Solution Limited Logo">
 </p>
 
 <h1 align="center">
-End-to-End Business Intelligence Analysis of the Olist E-Commerce Dataset
+  End-to-End Business Intelligence Analysis of the Olist E-Commerce Dataset
 </h1>
 
 <p align="center">
-SQL • Python • Power BI • Tableau
+  <strong>SQL • Python • Power BI • Tableau</strong>
 </p>
-
 
 <p align="center">
-<img src="assets/images/executive.png" width="900">
+  <img src="assets/images/executive.png" width="900" alt="Executive Dashboard">
 </p>
-
-
-# End-to-End Business Intelligence Analysis of the Olist E-Commerce Dataset
-
-## Project Overview
-
-This project demonstrates an end-to-end **Business Intelligence and Data Analytics workflow** using the Brazilian Olist E-Commerce Dataset. It showcases how raw transactional data can be transformed into actionable business insights through SQL, Python, Power BI, and Tableau.
-
-The project follows the complete analytics lifecycle—from data extraction and cleaning to exploratory analysis, interactive dashboard development, and executive-level business recommendations.
-
-The primary objective is to help business stakeholders understand sales performance, customer behavior, product performance, logistics efficiency, and strategic growth opportunities through data-driven decision-making.
 
 ---
 
+## Project Overview
+
+This project demonstrates an end-to-end **Business Intelligence and Data Analytics workflow** using the Brazilian Olist E-Commerce Dataset.
+
+The project showcases how raw transactional data can be transformed into actionable business insights through:
+
+* SQL data cleaning and business analysis
+* Python exploratory data analysis and visualization
+* Power BI data modeling and interactive dashboard development
+* Tableau visualization and analytical storytelling
+
+The complete workflow follows the analytics lifecycle from **data preparation and analysis to visualization, business insights, and strategic recommendations**.
+
+The primary objective is to help business stakeholders understand:
+
+* Sales performance
+* Customer behavior
+* Product performance
+* Revenue trends
+* Logistics efficiency
+* Customer retention opportunities
+* Strategic growth opportunities
+
+
 # Business Problem
 
-Olist is one of Brazil's largest e-commerce marketplaces, connecting thousands of sellers with customers across the country.
+E-commerce businesses generate large volumes of transactional, customer, product, payment, and logistics data. However, raw data alone does not provide decision-makers with the information required to improve business performance.
 
-Management wants to answer several critical business questions, including:
+This project analyzes the Brazilian Olist E-Commerce Dataset to answer key business questions related to:
 
-- How is revenue growing over time?
-- Which products and categories generate the highest revenue?
-- Which customer segments contribute the most value?
-- How efficient is the delivery process?
-- What strategic actions can improve business performance?
+* Revenue growth and sales performance
+* Customer purchasing behavior and retention
+* Product and category performance
+* Delivery and logistics efficiency
+* Geographic revenue concentration
+* Strategic growth opportunities
 
-This project provides a complete Business Intelligence solution to answer these questions.
+The objective is to transform raw relational data into reliable business intelligence that can support data-driven decision-making.
 
 ---
 
@@ -54,37 +65,44 @@ This project provides a complete Business Intelligence solution to answer these 
 
 The project aims to:
 
-- Clean and prepare a relational e-commerce dataset.
-- Perform business analysis using SQL.
-- Conduct exploratory data analysis with Python.
-- Build interactive Business Intelligence dashboards in Power BI.
-- Design executive dashboards for decision-making.
-- Generate actionable business insights and strategic recommendations.
+* Clean and validate a relational e-commerce dataset.
+* Perform exploratory and business analysis using SQL.
+* Conduct deeper exploratory data analysis using Python.
+* Perform customer segmentation using RFM analysis.
+* Analyze revenue, products, customers, and logistics performance.
+* Build interactive Business Intelligence dashboards using Power BI.
+* Develop analytical visualizations and storytelling dashboards using Tableau.
+* Translate analytical findings into actionable business recommendations.
 
 ---
 
 # Project Architecture
 
+The project follows a structured end-to-end analytics workflow:
+
 ```text
-Raw CSV Dataset
+Raw E-Commerce Dataset
         │
         ▼
-SQL Data Cleaning & Validation
+Data Cleaning & Validation
         │
         ▼
-Business Analysis (SQL)
+SQL Business Analysis
         │
         ▼
 Python Exploratory Data Analysis
         │
         ▼
+Customer & Product Segmentation
+        │
+        ▼
 Power BI Data Modeling
         │
         ▼
-DAX Measures
+DAX Measures & KPI Development
         │
         ▼
-Interactive Dashboards
+Interactive BI Dashboards
         │
         ▼
 Business Insights
@@ -97,288 +115,334 @@ Strategic Recommendations
 
 # Project Stages
 
-## Stage 1 — SQL Analytics
+The project is organized into four analytical stages:
 
-### Objective
+| Stage       | Primary Focus                                         | Main Tools |
+| ----------- | ----------------------------------------------------- | ---------- |
+| **Stage 1** | Data cleaning, validation, and business analysis      | MySQL      |
+| **Stage 2** | Exploratory analysis, segmentation, and visualization | Python     |
+| **Stage 3** | Interactive Business Intelligence reporting           | Power BI   |
+| **Stage 4** | Advanced visualization and analytical storytelling    | Tableau    |
 
-The SQL stage focuses on transforming raw relational data into meaningful business information through querying, aggregation, and analytical calculations.
+Each stage builds on the previous one, demonstrating how the same business problem can be analyzed progressively using different analytical and Business Intelligence tools.
 
-### Tools Used
 
-- MySQL
-- MySQL Workbench
+# Stage 1 — SQL Analytics
 
-### Skills Demonstrated
+## Objective
 
-- Data Cleaning
-- Complex Joins
-- Common Table Expressions (CTEs)
-- Window Functions
-- Aggregations
-- Subqueries
-- Customer Segmentation
-- Product Performance Analysis
-- Delivery Performance Analysis
-- Revenue Analysis
+The SQL stage establishes the analytical foundation of the project.
+
+The relational Olist dataset was explored, cleaned, validated, and analyzed using MySQL to transform multiple transactional tables into business-ready insights.
+
+This stage focused on understanding the relationships between customers, orders, products, sellers, payments, reviews, and delivery information.
 
 ---
 
-# SQL Business Questions
+## Tools Used
 
-## Revenue Analysis
-
-- How does revenue change monthly?
-- How does revenue change yearly?
-- Which months generate the highest revenue?
+* MySQL
+* MySQL Workbench
 
 ---
 
-## Customer Analysis
+## Skills Demonstrated
 
-- One-time vs Repeat Customers
-- Average Order Value
-- Customer Purchase Behaviour
-- Customer Revenue Contribution
-
----
-
-## Product Analysis
-
-- Best Selling Categories
-- High Revenue Products
-- Low Demand Products
-- Product Segmentation
+* Relational Data Analysis
+* Data Cleaning and Validation
+* Complex SQL Joins
+* Common Table Expressions (CTEs)
+* Window Functions
+* Aggregations
+* Subqueries
+* Customer Segmentation
+* Product Performance Analysis
+* Revenue Analysis
+* Delivery Performance Analysis
 
 ---
 
-## Logistics Analysis
+## SQL Business Questions
 
-- Delivery Performance
-- Freight Cost Analysis
-- Estimated vs Actual Delivery
-- Geographic Delivery Performance
+### Revenue Analysis
+
+* How does revenue change over time?
+* Which months and years generate the highest revenue?
+* Which states generate the most revenue?
+* Which product categories contribute the most revenue?
+
+### Customer Analysis
+
+* How many customers make only one purchase?
+* How many customers make repeat purchases?
+* What is the revenue contribution of one-time and repeat customers?
+* What is the average order value by customer type?
+
+### Product Analysis
+
+* Which products generate the highest revenue?
+* Which products have the highest demand?
+* Which products generate high revenue but have relatively low demand?
+* How can products be segmented according to value and demand?
+
+### Logistics Analysis
+
+* What is the average delivery time?
+* How does actual delivery time compare with the estimated delivery date?
+* Which regions experience slower delivery?
+* How does freight cost vary across the marketplace?
 
 ---
 
-# Sample SQL Query
+## Sample SQL Analysis
 
-## Monthly Revenue Trend
+### 1. Monthly Revenue Trend
 
 ```sql
 SELECT
     YEAR(order_purchase_timestamp) AS year,
     MONTHNAME(order_purchase_timestamp) AS month_name,
     SUM(price) AS revenue
-FROM orders o
-JOIN order_items oi
-ON o.order_id = oi.order_id
-GROUP BY 1,2
-ORDER BY YEAR(order_purchase_timestamp),
-MONTH(order_purchase_timestamp);
+FROM orders AS o
+JOIN order_items AS oi
+    ON o.order_id = oi.order_id
+GROUP BY
+    YEAR(order_purchase_timestamp),
+    MONTH(order_purchase_timestamp),
+    MONTHNAME(order_purchase_timestamp)
+ORDER BY
+    year,
+    MONTH(order_purchase_timestamp);
 ```
 
-### Business Insight
+### Business Purpose
 
-This query identifies seasonal revenue trends and helps management recognize peak sales periods for inventory planning and marketing campaigns.
+This analysis creates a monthly revenue trend that can be used to identify:
+
+* seasonal patterns;
+* peak sales periods;
+* revenue growth trends;
+* periods requiring additional inventory or marketing investment.
 
 ---
 
-# Sample SQL Query
-
-## Customer Segmentation
+### 2. Customer Segmentation: One-Time vs Repeat Customers
 
 ```sql
 WITH customer_orders AS (
 
-SELECT
-customer_unique_id,
-COUNT(DISTINCT o.order_id) total_orders,
-SUM(price) total_revenue
+    SELECT
+        c.customer_unique_id,
+        COUNT(DISTINCT o.order_id) AS total_orders,
+        SUM(oi.price) AS total_revenue
 
-FROM customers c
+    FROM customers AS c
 
-JOIN orders o
-ON c.customer_id=o.customer_id
+    JOIN orders AS o
+        ON c.customer_id = o.customer_id
 
-JOIN order_items oi
-ON o.order_id=oi.order_id
+    JOIN order_items AS oi
+        ON o.order_id = oi.order_id
 
-GROUP BY customer_unique_id
-
+    GROUP BY
+        c.customer_unique_id
 )
 
 SELECT
+    CASE
+        WHEN total_orders = 1 THEN 'One-Time Customer'
+        ELSE 'Repeat Customer'
+    END AS customer_status,
 
-CASE
-
-WHEN total_orders=1 THEN 'One Time'
-
-ELSE 'Repeat'
-
-END customer_status,
-
-COUNT(*) customers,
-
-SUM(total_revenue) revenue,
-
-AVG(total_revenue/total_orders) avg_order_value
+    COUNT(*) AS customers,
+    SUM(total_revenue) AS revenue,
+    AVG(total_revenue / total_orders) AS average_order_value
 
 FROM customer_orders
 
-GROUP BY customer_status;
+GROUP BY
+    customer_status;
 ```
 
-### Business Insight
+### Business Purpose
 
-This analysis quantifies customer retention behaviour and identifies opportunities for customer loyalty programs.
+This analysis measures customer retention behavior by comparing:
+
+* one-time customers;
+* repeat customers;
+* customer population size;
+* revenue contribution;
+* average order value.
+
+The results help identify customer retention and loyalty opportunities.
 
 ---
 
-# Sample SQL Query
-
-## Product Performance Ranking
+### 3. Product Performance Ranking
 
 ```sql
-WITH product_perf AS (
+WITH product_performance AS (
 
-SELECT
+    SELECT
+        product_id,
+        COUNT(*) AS total_orders,
+        SUM(price) AS total_revenue
 
-product_id,
+    FROM order_items
 
-COUNT(*) total_orders,
-
-SUM(price) total_revenue
-
-FROM order_items
-
-GROUP BY product_id
-
+    GROUP BY
+        product_id
 )
 
 SELECT
+    product_id,
+    total_orders,
+    total_revenue,
 
-product_id,
+    NTILE(4) OVER (
+        ORDER BY total_revenue DESC
+    ) AS revenue_quartile,
 
-total_orders,
+    RANK() OVER (
+        ORDER BY total_revenue DESC
+    ) AS revenue_rank
 
-total_revenue,
-
-NTILE(4) OVER(
-
-ORDER BY total_revenue DESC
-
-) revenue_quartile,
-
-RANK() OVER(
-
-ORDER BY total_revenue DESC
-
-) revenue_rank
-
-FROM product_perf;
+FROM product_performance;
 ```
 
-### Business Insight
+### Business Purpose
 
-Ranks products based on revenue contribution to identify top-performing and underperforming products.
+This analysis ranks products according to revenue contribution and groups them into revenue quartiles.
+
+It supports:
+
+* product prioritization;
+* revenue concentration analysis;
+* identification of high-value products;
+* product portfolio analysis.
 
 ---
 
-# SQL Stage Summary
+# SQL Stage Findings
 
-### Key Findings
+The SQL analysis revealed several important business patterns:
 
-- Credit Cards are the dominant payment method.
-- One-time customers contribute the majority of revenue.
-- Revenue demonstrates strong seasonality.
-- Actual deliveries generally outperform estimated delivery dates.
-- Revenue is concentrated among a relatively small number of products.
+### Payment Behavior
+
+* Credit cards were the dominant payment method.
+
+### Customer Behavior
+
+* The customer base is heavily dominated by one-time buyers.
+* Repeat customers represent an important opportunity for long-term retention and revenue growth.
+
+### Revenue Performance
+
+* Revenue demonstrates seasonal patterns.
+* Revenue is geographically concentrated, with São Paulo generating the highest revenue.
+
+### Product Performance
+
+* Revenue is concentrated among a relatively small number of products and categories.
+* High-revenue products are not always the products with the highest purchase frequency.
+
+### Logistics
+
+* Actual delivery performance generally compares favorably with estimated delivery timelines.
+* Delivery performance varies across geographic regions.
+
+---
+
+## SQL Stage Summary
+
+The SQL stage transformed the raw relational Olist dataset into structured business information.
+
+It established the foundation for the subsequent Python analysis and Power BI data model by identifying key business metrics, customer behavior patterns, product performance trends, revenue drivers, and logistics insights.
 
 
-# Stage 2 — Python Analytics
+# Stage 2 — Python Analytics and Exploratory Data Analysis
 
 ## Objective
 
-The Python stage extends the SQL analysis by performing exploratory data analysis (EDA), feature engineering, customer segmentation, statistical summaries, and business-focused visualizations.
+The Python stage extends the SQL analysis through exploratory data analysis, feature engineering, customer segmentation, product analysis, statistical summaries, and data visualization.
 
-Unlike SQL, which focuses on extracting and transforming data, Python enables deeper analytical exploration, visualization, and storytelling.
-
----
-
-# Tools Used
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- SQLAlchemy
-- Jupyter Notebook
+Python was used to investigate patterns in the data, identify relationships between business variables, and prepare analytical outputs for visualization and dashboard development.
 
 ---
 
-# Skills Demonstrated
+## Tools Used
 
-- Data Cleaning with Pandas
-- Exploratory Data Analysis (EDA)
-- Feature Engineering
-- Customer RFM Analysis
-- Product Segmentation
-- Revenue Trend Analysis
-- Statistical Analysis
-- Business Visualization
-- Data Storytelling
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* SQLAlchemy
 
 ---
 
-# Python Workflow
+## Skills Demonstrated
 
-```text
-SQL Cleaned Data
-        │
-        ▼
-Import into Python
-        │
-        ▼
-Feature Engineering
-        │
-        ▼
-Exploratory Data Analysis
-        │
-        ▼
-Customer Segmentation
-        │
-        ▼
-Business Visualizations
-        │
-        ▼
-Business Insights
-```
+* Data Loading and Integration
+* Data Cleaning and Transformation
+* Exploratory Data Analysis (EDA)
+* Feature Engineering
+* Statistical Analysis
+* Customer Segmentation
+* RFM Analysis
+* Product Performance Analysis
+* Data Visualization
+* Business Insight Generation
 
 ---
 
-# Feature Engineering
+## Key Python Analyses
 
-Several new analytical variables were created during this stage, including:
+### Revenue Trend Analysis
 
-- Customer Status
-- Revenue Contribution
-- Product Performance Segment
-- Customer Revenue
-- Average Order Value
-- Monthly Revenue
-- Revenue Percentage
-- RFM Metrics
+Monthly and yearly revenue trends were analyzed to identify:
 
-These features formed the basis for later dashboard development.
+* revenue growth patterns;
+* seasonal sales behavior;
+* peak revenue periods;
+* changes in business performance over time.
+
+### Customer Behavior Analysis
+
+Customer purchasing behavior was analyzed to understand:
+
+* one-time versus repeat purchasing;
+* customer revenue contribution;
+* average customer value;
+* purchase frequency;
+* customer retention opportunities.
+
+### RFM Customer Segmentation
+
+RFM analysis was used to segment customers according to:
+
+* **Recency** — how recently a customer made a purchase;
+* **Frequency** — how often a customer made a purchase;
+* **Monetary Value** — how much revenue a customer generated.
+
+Customers were assigned RFM scores and grouped into behavioral segments such as:
+
+* Champions;
+* Loyal Customers;
+* Potential Loyalists;
+* New Customers;
+* At Risk Customers;
+* Lost Customers.
+
+This analysis provided a framework for identifying customer retention and reactivation opportunities.
 
 ---
 
-# Sample Analysis
+## Sample Python Analysis
 
-## Monthly Revenue Trend
+### 1. Monthly Revenue Trend
 
-```python
+```python id="7pkqly"
 monthly_revenue = (
     merged_orders
     .groupby(["year", "month_name"])
@@ -389,15 +453,19 @@ monthly_revenue = (
 )
 ```
 
-### Business Purpose
+### What it does
 
-This analysis identifies revenue trends and seasonality across different months and years.
+This transformation:
+
+* groups transactions by year and month;
+* calculates total revenue;
+* creates a dataset suitable for trend visualization.
 
 ---
 
-## Customer Revenue Segmentation
+### 2. Customer Revenue Segmentation
 
-```python
+```python id="jj9hsp"
 customer_status_summary = (
     customer_summary
     .groupby("customer_status")
@@ -409,301 +477,222 @@ customer_status_summary = (
 )
 
 customer_status_summary["revenue_percentage"] = (
-    customer_status_summary["total_revenue"] /
-    customer_status_summary["total_revenue"].sum()
+    customer_status_summary["total_revenue"]
+    / customer_status_summary["total_revenue"].sum()
 ) * 100
 ```
 
-### Business Purpose
+### What it does
 
-Calculates:
+This analysis calculates:
 
-- Revenue contribution
-- Customer purchase behaviour
-- Average order value
-- Customer segment distribution
+* customer groups;
+* total orders;
+* total revenue;
+* percentage contribution to overall revenue.
 
 ---
 
-## Product Segmentation
+### 3. Product Performance Segmentation
 
-```python
+```python id="cq7r8d"
 revenue_threshold = product_summary["total_revenue"].mean()
+
 units_threshold = product_summary["total_orders"].mean()
 
+
 def segment(row):
-    if row["total_revenue"] >= revenue_threshold and row["total_orders"] >= units_threshold:
+
+    if (
+        row["total_revenue"] >= revenue_threshold
+        and row["total_orders"] >= units_threshold
+    ):
         return "High Value & High Demand"
+
     elif row["total_revenue"] >= revenue_threshold:
         return "High Value & Low Demand"
+
     elif row["total_orders"] >= units_threshold:
         return "Low Value & High Demand"
+
     else:
         return "Low Value & Low Demand"
 
-product_summary["segment"] = product_summary.apply(segment, axis=1)
+
+product_summary["segment"] = (
+    product_summary.apply(segment, axis=1)
+)
 ```
 
-### Business Purpose
+### What it does
 
-Segments products according to their revenue generation and customer demand.
+Products are classified according to two dimensions:
+
+* revenue contribution;
+* purchase demand.
+
+This produces four analytical segments:
+
+| Revenue | Demand | Segment                  |
+| ------- | ------ | ------------------------ |
+| High    | High   | High Value & High Demand |
+| High    | Low    | High Value & Low Demand  |
+| Low     | High   | Low Value & High Demand  |
+| Low     | Low    | Low Value & Low Demand   |
 
 ---
 
-# Visualizations
+# Python Visualizations
 
 ## Monthly Revenue Trend
 
-```python
-# Visualization code
-```
+This visualization shows how revenue changes over time and helps identify seasonal sales patterns and peak revenue periods.
 
-**Output**
-
-![Monthly Revenue Trend](python/images/monthly_trends.png)
+![Monthly Revenue Trend](python/images/monthly_trends.jpg)
 
 ---
 
-## Revenue by Product Category
+## Product Performance Segmentation
 
-```python
-# Visualization code
-```
+A scatter plot was used to compare product revenue against demand.
 
-**Output**
+This helps identify:
 
-![Category Revenue](reports/visuals/category_revenue.png)
+* high-value products;
+* high-demand products;
+* products with strong revenue but lower demand;
+* products with lower revenue and lower demand.
 
----
-
-## Customer Revenue Distribution
-
-```python
-# Visualization code
-```
-
-**Output**
-
-![Customer Revenue Distribution](reports/visuals/customer_revenue_distribution.png)
+![Product Performance Segmentation](python/images/product_segmentation.jpg)
 
 ---
 
-## Customer RFM Segmentation
+## Customer Segmentation
 
-```python
-# Visualization code
-```
+Customer segments were visualized to understand the composition of the customer base.
 
-**Output**
-
-![Customer RFM Segments](python/images/customer_segmentation.png)
+![Customer Segmentation](python/images/customer_segmentation.jpg)
 
 ---
 
-## Product Segmentation
+# Python Stage Key Findings
 
-```python
-# Visualization code
-```
+### Customer Insights
 
-**Output**
+* The customer base is dominated by one-time buyers.
+* Repeat customers represent an important retention opportunity.
+* RFM segmentation identifies different customer behaviors requiring different engagement strategies.
 
-![Product Segmentation](python/images/product_segmentation.png)
+### Product Insights
 
----
+* Revenue is concentrated among a smaller number of products and categories.
+* High-value products are not always the products with the highest purchase frequency.
+* Product segmentation supports differentiated product strategies.
 
-## Delivery Performance Analysis
+### Revenue Insights
 
-```python
-# Visualization code
-```
+* Revenue demonstrates clear seasonal patterns.
+* Certain periods generate significantly higher sales than others.
 
-**Output**
+### Analytical Value
 
-![Delivery Performance](reports/visuals/delivery_performance.png)
-
----
-
-# Python Business Insights
-
-## Customer Insights
-
-- One-time customers generated the majority of revenue.
-- Repeat customers represent the greatest opportunity for long-term growth.
-- Customer spending is highly skewed toward a relatively small number of customers.
-
----
-
-## Product Insights
-
-- Revenue is concentrated within a few product categories.
-- High-value products are not always the most frequently purchased.
-- Product segmentation highlights opportunities for pricing and inventory optimization.
-
----
-
-## Revenue Insights
-
-- Revenue exhibits clear seasonal trends.
-- Peak sales occur during promotional periods.
-- Monthly revenue growth provides valuable forecasting signals.
-
----
-
-## Logistics Insights
-
-- Delivery performance is generally reliable.
-- Delivery time varies across different states.
-- Freight costs differ significantly by region and product category.
-
----
-
-# Python Stage Summary
-
-Python transformed SQL query outputs into rich analytical insights through advanced data manipulation, visualization, and customer segmentation. The outputs from this stage were later integrated into the Power BI dashboards for executive reporting.
+The Python stage provided deeper exploratory analysis and prepared analytical insights for the Power BI and Tableau dashboard stages.
 
 
 # Stage 3 — Power BI Business Intelligence
 
 ## Objective
 
-The Power BI stage transforms analytical outputs from SQL and Python into interactive Business Intelligence dashboards that enable executives and stakeholders to monitor business performance, identify trends, and support strategic decision-making.
+The Power BI stage transforms the analytical outputs from the SQL and Python stages into an interactive Business Intelligence reporting solution.
 
-The dashboards were designed using a star-schema data model, DAX measures, and interactive report navigation to provide a complete view of the Olist e-commerce business.
+The dashboard was designed to provide stakeholders with a consolidated view of:
 
----
-
-# Tools Used
-
-- Power BI Desktop
-- Power Query
-- DAX (Data Analysis Expressions)
-- Data Modeling
-
----
-
-# Skills Demonstrated
-
-- Data Modeling (Star Schema)
-- Relationship Management
-- Power Query Data Transformation
-- DAX Measure Development
-- Time Intelligence
-- KPI Design
-- Interactive Dashboard Development
-- Business Storytelling
-- Executive Reporting
-- Strategic Business Analysis
+* Sales performance
+* Revenue trends
+* Customer behavior
+* Customer segmentation
+* Product performance
+* Logistics performance
+* Geographic revenue distribution
+* Strategic business opportunities
 
 ---
 
-# Power BI Workflow
+## Power BI Data Model
 
-```text
-SQL Cleaned Dataset
-        │
-        ▼
-Power Query
-        │
-        ▼
-Data Modeling
-        │
-        ▼
-Relationship Management
-        │
-        ▼
-DAX Measures
-        │
-        ▼
-Interactive Dashboards
-        │
-        ▼
-Business Insights
-        │
-        ▼
-Strategic Recommendations
-```
+The Power BI solution uses a relational data model connecting the major business entities in the Olist marketplace.
 
----
+The model includes:
 
-# Data Model
+* Customers
+* Orders
+* Order Items
+* Products
+* Sellers
+* Payments
+* Reviews
+* Geolocation
+* RFM Customer Analysis
 
-The Power BI report follows a relational data model connecting:
+The data model supports analysis across:
 
-- Customers
-- Orders
-- Order Items
-- Products
-- Sellers
-- Payments
-- Calendar Table
-- Customer RFM Table
-
-This model supports efficient filtering, time intelligence calculations, and interactive analysis across multiple dashboards.
+* customer behavior;
+* orders and revenue;
+* product performance;
+* seller performance;
+* payment behavior;
+* customer reviews;
+* delivery performance;
+* geographic distribution.
 
 ---
 
-# Key DAX Measures
+## Power BI Skills Demonstrated
 
-Some of the primary DAX measures developed include:
-
-### Revenue Measures
-
-- Net Revenue
-- Gross Revenue
-- Average Order Value (AOV)
-
-### Time Intelligence
-
-- Previous Month Revenue
-- Month-over-Month Revenue Difference
-- Month-over-Month Growth %
-- Year-to-Date (YTD) Sales
-
-### Customer Measures
-
-- Total Customers
-- Purchasing Customers
-- Average Customer Value
-- RFM Scores
-- Customer Segments
-
-### Logistics Measures
-
-- Average Delivery Days
-- Late Deliveries
-- On-Time Delivery %
-- Average Freight Cost
+* Data Import and Transformation
+* Data Modeling
+* Relationship Management
+* Star Schema Concepts
+* DAX Measures
+* Calculated Columns
+* KPI Development
+* RFM Analysis
+* Customer Segmentation
+* Interactive Filtering
+* Drill-Through Analysis
+* Dashboard Design
+* Business Intelligence Storytelling
 
 ---
 
-# Dashboard Pages
+# Power BI Dashboard Structure
+
+The Power BI solution is organized into dedicated analytical dashboards.
 
 ---
 
 ## 1. Executive Dashboard
 
-### Purpose
+The Executive Dashboard provides a high-level overview of overall business performance.
 
-Provide executives with an overall view of business performance.
+### Key Metrics
 
-### KPIs
+* Total Revenue
+* Total Orders
+* Total Customers
+* Average Order Value
+* Average Customer Value
+* Average Recency
+* Total Products
+* On-Time Delivery Rate
 
-- Net Revenue
-- Total Orders
-- Total Customers
-- Average Order Value
-- Month-over-Month Growth
-- Year-to-Date Sales
+### Key Visuals
 
-### Visuals
-
-- Revenue Trend
-- Revenue by Year
-- Monthly Revenue Trend
-- KPI Cards
-
-### Dashboard Preview
+* Revenue trend over time
+* Revenue by state
+* Revenue by product category
+* Order performance
+* Customer segment distribution
 
 ![Executive Dashboard](dashboards/powerbi/images/executive.png)
 
@@ -711,421 +700,676 @@ Provide executives with an overall view of business performance.
 
 ## 2. Sales Performance Dashboard
 
-### Purpose
+The Sales Performance Dashboard focuses on revenue and order performance.
 
-Analyze revenue drivers and sales performance.
+### Analysis Includes
 
-### Visuals
+* Monthly revenue trends
+* Year-over-year revenue performance
+* Monthly order trends
+* Average Order Value
+* Revenue by customer state
+* Revenue contribution by product category
+* Payment method distribution
 
-- Revenue by State
-- Revenue by Product Category
-- Top Performing Categories
-- Orders by State
-- Revenue Contribution
+### Key Business Question
 
-### Dashboard Preview
+> When, where, and through which categories is the business generating the most revenue?
 
-![Sales Dashboard](dashboards/powerbi/images/sales.png)
+![Sales Performance Dashboard](dashboards/powerbi/images/sales.png)
 
 ---
 
 ## 3. Customer Analysis Dashboard
 
-### Purpose
+The Customer Analysis Dashboard focuses on customer behavior, value, and retention.
 
-Understand customer behaviour through RFM Analysis.
+### Analysis Includes
 
-### Visuals
+* Total customer population
+* One-time versus repeat customers
+* Average Customer Value
+* Average Recency
+* Purchase frequency
+* RFM customer segmentation
+* Customer segment distribution
+* Top customers by revenue
 
-- Customer Segmentation
-- Top Customers
-- Customer Value Distribution
-- Recency Analysis
-- Frequency Analysis
-- Monetary Analysis
+### Key Customer Insights
 
-### Dashboard Preview
+The analysis revealed a highly concentrated one-time customer base, highlighting a significant opportunity to improve customer retention and repeat purchasing.
 
-![Customer Dashboard](dashboards/powerbi/images/customers.png)
+The RFM analysis also identified customer groups with different behavioral characteristics, allowing retention strategies to be targeted according to customer value and engagement.
+
+![Customer Analysis Dashboard](dashboards/powerbi/images/customers.png)
 
 ---
 
-## 4. Logistics & Delivery Dashboard
+## 4. Product Performance Dashboard
 
-### Purpose
+The Product Performance Dashboard evaluates product and category performance.
 
-Evaluate operational efficiency and delivery performance.
+### Analysis Includes
 
-### KPIs
+* Revenue by product category
+* Top products by revenue
+* Top products by demand
+* Product revenue contribution
+* High-value versus high-demand products
+* Category performance comparison
 
-- Average Delivery Days
-- On-Time Delivery Rate
-- Late Deliveries
-- Average Freight Cost
+### Key Business Question
 
-### Visuals
+> Which products and categories are driving revenue, and which products have the greatest growth potential?
 
-- Delivery Status
-- Delivery Trend
-- Delivery by State
-- Freight Analysis
+---
 
-### Dashboard Preview
+## 5. Logistics Dashboard
+
+The Logistics Dashboard evaluates delivery and operational performance.
+
+### Analysis Includes
+
+* Average delivery time
+* Estimated versus actual delivery performance
+* On-time delivery performance
+* Delivery performance by state
+* Freight cost analysis
+* Delivery trends
+
+### Key Business Question
+
+> How efficiently is the marketplace fulfilling customer orders?
 
 ![Logistics Dashboard](dashboards/powerbi/images/logistics.png)
 
 ---
 
-## 5. Business Insights Dashboard
+## 6. Business Insights and Recommendations
 
-### Purpose
+The final Power BI analysis translates the analytical findings into actionable business recommendations.
 
-Summarize the most important analytical findings for management.
+| Priority  | Recommendation                             | Expected Impact               |
+| --------- | ------------------------------------------ | ----------------------------- |
+| 🔴 High   | Introduce a customer loyalty program       | Increase repeat purchases     |
+| 🔴 High   | Increase marketing investment in São Paulo | Maximize revenue growth       |
+| 🟡 Medium | Expand the Health & Beauty category        | Increase category sales       |
+| 🟡 Medium | Improve logistics in slow-delivery states  | Improve customer satisfaction |
+| 🟢 Low    | Cross-sell related products                | Increase average order value  |
 
-### Revenue Insights
-
-- Highest Revenue State
-- Best Performing Category
-- Peak Sales Month
-
-### Customer Insights
-
-- Largest Customer Segment
-- Average Customer Value
-- Customer Retention Opportunity
-
-### Operational Insights
-
-- Delivery Performance
-- Logistics Efficiency
-
-### Dashboard Preview
-
-![Business Insights](dashboards/powerbi/images/business.png)
+![Business Recommendations](dashboards/powerbi/images/recommendation.png)
 
 ---
 
-## 6. Strategic Recommendations
+# Power BI Key Findings
 
-### Purpose
+### Sales Performance
 
-Convert analytical findings into actionable business recommendations.
+* São Paulo generated the highest revenue, contributing approximately **$5.2 million**.
+* November 2017 recorded the highest monthly revenue.
+* Health & Beauty was the highest-revenue product category, generating approximately **$1.26 million**.
 
-### Key Recommendations
+### Customer Performance
 
-- Introduce a customer loyalty program to improve customer retention.
-- Increase marketing investment in São Paulo, the company's highest revenue-generating market.
-- Expand the Health & Beauty category, the strongest-performing product category.
-- Improve delivery performance in slower regions to enhance customer satisfaction.
-- Promote cross-selling strategies to increase Average Order Value.
+* Loyal Customers represent the largest RFM customer segment.
+* Loyal Customers account for approximately **39.33%** of the customer base.
+* The average customer value is approximately **$142**.
+* Average customer recency is approximately **244 days**.
+* One-time customers represent approximately **96.27%** of the customer base.
 
-### Dashboard Preview
+### Strategic Implication
 
-![Strategic Recommendations](dashboards/powerbi/images/recommendation.png)
+The extremely high proportion of one-time buyers represents one of the largest opportunities identified in the project.
 
----
+Even a modest improvement in repeat purchase behavior could significantly improve:
 
-# Power BI Business Insights
-
-## Revenue
-
-- São Paulo generated approximately **$5.2M**, making it the company's strongest market.
-- Health & Beauty generated approximately **$1.26M**, making it the highest-performing product category.
-- November 2017 recorded the highest monthly revenue.
-
----
-
-## Customers
-
-- Loyal Customers represent **39.33%** of the customer base.
-- Average Customer Value is approximately **$142**.
-- Average customer recency is **244 days**.
-- Approximately **96.27%** of customers made only one purchase, highlighting a significant customer retention opportunity.
+* customer lifetime value;
+* revenue stability;
+* marketing efficiency;
+* long-term customer retention.
 
 ---
 
-## Operations
+## Power BI Dashboard File
 
-- Delivery performance remains reliable overall.
-- Regional delivery times vary across states.
-- Freight cost analysis highlights opportunities for logistics optimization.
+The completed Power BI dashboard is available in the repository:
 
----
+```text
+dashboards/powerbi/
+```
 
-# Executive Summary
-
-The Power BI dashboards transform complex transactional data into meaningful business intelligence.
-
-The analysis demonstrates that while Olist maintains strong revenue performance, future growth depends largely on improving customer retention, optimizing logistics performance, and investing in high-performing markets and product categories.
-
-The report provides executives with a complete view of business performance while supporting strategic decision-making through interactive dashboards and actionable recommendations.
+The Power BI report contains interactive dashboards designed for business performance monitoring, customer analysis, product analysis, logistics analysis, and strategic decision-making.
 
 
-# Stage 4 — Tableau Business Intelligence (Planned)
+# Stage 4 — Tableau Analytics and Visualization
 
 ## Objective
 
-The Tableau stage extends the Business Intelligence workflow by recreating selected dashboards using Tableau to demonstrate dashboard development across multiple BI platforms.
+The Tableau stage focuses on advanced data visualization, analytical storytelling, and interactive exploration of the Olist e-commerce data.
 
-While the primary reporting solution for this project was developed in Power BI, Tableau will be used to showcase additional visualization techniques and interactive storytelling capabilities.
-
----
-
-## Planned Dashboards
-
-### Executive Dashboard
-
-- Revenue KPIs
-- Monthly Revenue Trend
-- Year-over-Year Growth
-- Average Order Value
-
-**Preview**
-
-![Tableau Executive Dashboard](dashboards/tableau/images/executive.png)
+While Power BI was used primarily for Business Intelligence reporting and KPI monitoring, Tableau was used to explore advanced visual analytics, trends, relationships, rankings, and analytical patterns.
 
 ---
 
-### Sales Performance Dashboard
+## Tableau Skills Demonstrated
 
-- Revenue by Product Category
-- Revenue by State
-- Product Contribution
-- Geographic Performance
-
-**Preview**
-
-![Tableau Sales Dashboard](dashboards/tableau/images/tableau_sales_dashboard.png)
-
----
-
-
-
-![Tableau Charts](dashboards/tableau/images/pareto_category.png)
-![Tableau Charts](dashboards/tableau/images/pareto_product.png)
-![Tableau Charts](dashboards/tableau/images/revenue_category.png)
-![Tableau Charts](dashboards/tableau/images/monthly_revenue_trend.png)
-![Tableau Charts](dashboards/tableau/images/monthly_moving_average.png)
-
-
----
-
-## Tableau Concepts to be Demonstrated
-
-- Parameters
-- Sets
-- Groups
-- Bins
-- Histograms
-- Level of Detail (LOD) Expressions
-- Table Calculations
-- Dashboard Actions
-- Interactive Filters
-- Story Points
+* Interactive Dashboard Design
+* Advanced Data Visualization
+* Calculated Fields
+* Parameters
+* Sets
+* Groups
+* Bins
+* Histograms
+* Clustering
+* Table Calculations
+* Level of Detail (LOD) Expressions
+* Window Functions
+* Running Totals
+* Moving Averages
+* Pareto Analysis
+* Trend Analysis
+* Dashboard Actions
+* Analytical Storytelling
 
 ---
 
-## Tableau Status
+# Tableau Analytical Visualizations
 
-- ✅ SQL Analytics Completed
-- ✅ Python Analytics Completed
-- ✅ Power BI Dashboards Completed
-- 🚧 Tableau Dashboards Planned
+The Tableau analysis includes a collection of analytical charts designed to explore different dimensions of business performance.
 
 ---
+
+## Revenue Trend Analysis
+
+Revenue trends were analyzed over time to identify:
+
+* monthly sales patterns;
+* seasonal fluctuations;
+* revenue growth;
+* periods of peak performance.
+
+![Monthly Revenue Trend](dashboards/Tableau/images/monthly_revenue_trend.png)
+
+---
+
+## Month-over-Month Revenue Analysis
+
+Month-over-month analysis was used to evaluate changes in revenue performance between periods.
+
+This helps identify:
+
+* positive growth periods;
+* revenue declines;
+* seasonal performance changes.
+
+![Month-over-Month Revenue Analysis](dashboards/Tableau/images/mom.png)
+
+---
+
+## Monthly Moving Average
+
+A moving average was used to smooth short-term fluctuations and reveal the underlying revenue trend.
+
+![Monthly Moving Average](dashboards/Tableau/images/monthly_moving_average.png)
+
+---
+
+## Monthly Running Total
+
+The running total visualization tracks cumulative revenue performance over time.
+
+![Monthly Running Total](dashboards/Tableau/images/monthly_running_total.png)
+
+---
+
+## Customer Segmentation
+
+Customer segmentation was visualized to understand the composition of the customer base and identify important customer groups.
+
+![Customer Segmentation](dashboards/Tableau/images/customer_segmentation.png)
+
+---
+
+## Delivery Time Distribution
+
+A distribution analysis was used to understand how delivery times vary across customer orders.
+
+This helps identify:
+
+* typical delivery durations;
+* delivery variability;
+* unusually long delivery times.
+
+![Delivery Time Distribution](dashboards/Tableau/images/delivery_time_destribution.png)
+
+---
+
+## Revenue by Product Category
+
+Category-level analysis was used to identify the product categories contributing the most revenue.
+
+![Revenue by Product Category](dashboards/Tableau/images/revenue_category.png)
+
+---
+
+## Pareto Analysis
+
+Pareto analysis was used to identify the products and categories contributing the largest share of revenue.
+
+This supports the business principle that a relatively small number of products or categories may contribute a disproportionately large share of total revenue.
+
+### Analysis Includes
+
+* cumulative revenue contribution;
+* product ranking;
+* category concentration;
+* identification of high-impact products.
+
+![Pareto Analysis by Category](dashboards/Tableau/images/pareto_category.png)
+
+![Pareto Analysis by Product](dashboards/Tableau/images/pareto_product.png)
+
+---
+
+## Category Performance and Customer Reviews
+
+Product category performance was compared against customer review ratings to explore the relationship between commercial performance and customer satisfaction.
+
+![Top Categories by Review Rating](dashboards/Tableau/images/top_category_by_review.png)
+
+---
+
+## Late Delivery Analysis
+
+Late delivery patterns were analyzed to identify relationships between delivery performance and customer experience.
+
+![One-Time Customer Late Delivery Analysis](dashboards/Tableau/images/one-time_late_delivery.png)
+
+---
+
+# Tableau Dashboard
+
+The Tableau dashboards combine multiple visualizations into interactive analytical views.
+
+The dashboards enable users to explore:
+
+* revenue trends;
+* product categories;
+* customer segments;
+* delivery performance;
+* product concentration;
+* analytical trends over time.
+
+![Tableau Executive Dashboard](dashboards/Tableau/images/executive.png)
+
+---
+
+## Tableau Stage Summary
+
+The Tableau stage demonstrates the use of advanced visualization techniques to move beyond basic reporting.
+
+The analysis focuses on:
+
+* discovering patterns;
+* comparing business segments;
+* identifying trends;
+* understanding distribution;
+* analyzing concentration;
+* communicating insights through interactive visual storytelling.
+
+The Tableau dashboards complement the Power BI solution by providing a different analytical perspective on the same e-commerce business.
+
 
 # Repository Structure
 
 ```text
-olist-ecommerce-business-intelligence/
+olist-ecommerce-business-intelligence-and-customer-analytics-project/
+│
+├── assets/
+│   └── images/
+│       ├── bethrass_logo.png
+│       ├── customers.png
+│       ├── executive.png
+│       ├── logistics.png
+│       ├── olist_banner.png
+│       ├── sales.png
+│       └── ...
 │
 ├── data/
 │   ├── raw/
-│   └── processed/
+│   │   └── .gitkeep
+│   │
+│   └── cleaned/
+│       └── .gitkeep
 │
 ├── sql/
-│   ├── data_cleaning.sql
-│   ├── exploratory_queries.sql
-│   └── business_analysis.sql
+│   ├── data_cleaning/
+│   ├── exploratory_analysis/
+│   └── business_analysis/
 │
 ├── python/
 │   ├── notebooks/
-│   ├── scripts/
-│   └── visuals/
+│   └── images/
+│       ├── customer_segmentation.jpg
+│       ├── monthly_trends.jpg
+│       └── product_segmentation.jpg
 │
 ├── dashboards/
-│   ├── powerbi/
-│   │   ├── Olist_Business_Intelligence.pbix
-│   │   └── images/
-│   │       ├── executive_dashboard.png
-│   │       ├── sales_dashboard.png
-│   │       ├── customer_dashboard.png
-│   │       ├── logistics_dashboard.png
-│   │       ├── business_insights_dashboard.png
-│   │       └── strategic_recommendations_dashboard.png
 │   │
-│   └── tableau/
-│       ├── workbook.twbx
+│   ├── Excel/
+│   │   ├── icons/
+│   │   └── images/
+│   │
+│   ├── PowerBI/
+│   │   ├── icons/
+│   │   └── images/
+│   │       ├── business.png
+│   │       ├── cover.png
+│   │       ├── customers.png
+│   │       ├── executive.png
+│   │       ├── logistics.png
+│   │       ├── recommendation.png
+│   │       └── sales.png
+│   │
+│   └── Tableau/
+│       ├── icons/
 │       └── images/
 │
 ├── reports/
-│   ├── documentation/
+│   ├── data_profiling/
 │   └── visuals/
 │
 ├── README.md
-│
-└── LICENSE
+└── .gitignore
 ```
 
 ---
 
-# Technologies Used
+# Technology Stack
 
-### Database
+## Database and SQL
 
-- MySQL
+* MySQL
+* MySQL Workbench
 
-### Programming
+### Used For
 
-- Python
-
-### Python Libraries
-
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- SQLAlchemy
-
-### Business Intelligence
-
-- Power BI
-- Power Query
-- DAX
-- Tableau
-
-### Version Control
-
-- Git
-- GitHub
+* Relational data analysis
+* Data cleaning
+* Data validation
+* Business analysis
+* Revenue analysis
+* Customer analysis
+* Product analysis
+* Logistics analysis
 
 ---
 
-# Key Business Insights
+## Python Analytics
 
-### Revenue
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* SQLAlchemy
 
-- São Paulo generated the highest revenue.
-- Health & Beauty is the highest-performing category.
-- November 2017 recorded peak sales.
+### Used For
 
----
-
-### Customers
-
-- Loyal Customers form the largest customer segment.
-- Average Customer Value is approximately **$142**.
-- Customer retention is the largest business opportunity.
-
----
-
-### Operations
-
-- Delivery performance remains strong.
-- Freight costs vary significantly by region.
-- Logistics optimization can improve customer satisfaction.
+* Exploratory Data Analysis
+* Data transformation
+* Feature engineering
+* Statistical analysis
+* Customer segmentation
+* RFM analysis
+* Product analysis
+* Data visualization
 
 ---
 
-# Strategic Recommendations
+## Business Intelligence
 
-- Introduce customer loyalty programs to improve repeat purchases.
-- Increase marketing investment in São Paulo.
-- Expand high-performing product categories.
-- Improve delivery performance in slower regions.
-- Implement cross-selling strategies to increase Average Order Value.
+* Microsoft Power BI
+* DAX
+* Power Query
+
+### Used For
+
+* Data modeling
+* KPI development
+* Interactive dashboards
+* Customer segmentation
+* RFM analysis
+* Business performance monitoring
+* Strategic recommendations
+
+---
+
+## Data Visualization
+
+* Tableau
+
+### Used For
+
+* Advanced visual analytics
+* Analytical storytelling
+* Pareto analysis
+* Moving averages
+* Running totals
+* Trend analysis
+* Distribution analysis
+* Dashboard interactivity
 
 ---
 
-# Skills Demonstrated
+# Project Status
 
-This project demonstrates practical experience in:
+## Completed
 
-### Data Analytics
-
-- Data Cleaning
-- Exploratory Data Analysis
-- Business Analysis
-
-### SQL
-
-- Joins
-- CTEs
-- Window Functions
-- Aggregations
-- Advanced Queries
-
-### Python
-
-- Pandas
-- Data Manipulation
-- Statistical Analysis
-- Business Visualization
-
-### Power BI
-
-- Data Modeling
-- DAX
-- Time Intelligence
-- Dashboard Development
-- KPI Design
-- Business Storytelling
-
-### Business Intelligence
-
-- Executive Reporting
-- Customer Segmentation (RFM)
-- Sales Analytics
-- Logistics Analytics
-- Strategic Decision Support
+* [x] Dataset exploration
+* [x] Data cleaning and validation
+* [x] SQL business analysis
+* [x] Python exploratory data analysis
+* [x] Customer segmentation
+* [x] RFM analysis
+* [x] Excel analysis
+* [x] Power BI data modeling
+* [x] Power BI executive dashboard
+* [x] Power BI sales performance dashboard
+* [x] Power BI customer analysis dashboard
+* [x] Power BI logistics dashboard
+* [x] Business insights and recommendations
+* [x] Tableau analytical visualizations
+* [x] Tableau dashboard development
+* [x] Portfolio documentation
 
 ---
+
+# Project Deliverables
+
+The project includes:
+
+| Deliverable                      | Tool            |
+| -------------------------------- | --------------- |
+| Relational data analysis         | MySQL           |
+| Exploratory data analysis        | Python          |
+| Spreadsheet analysis             | Microsoft Excel |
+| Business Intelligence dashboards | Power BI        |
+| Advanced visual analytics        | Tableau         |
+| Business recommendations         | Power BI        |
+| Project documentation            | Markdown        |
+
+---
+
+# Portfolio Value
+
+This project demonstrates the ability to work through a complete analytics workflow:
+
+```text
+Data
+  ↓
+Cleaning
+  ↓
+Validation
+  ↓
+SQL Analysis
+  ↓
+Python EDA
+  ↓
+Customer & Product Segmentation
+  ↓
+Excel Analysis
+  ↓
+Power BI Modeling
+  ↓
+Interactive Dashboards
+  ↓
+Tableau Visualization
+  ↓
+Business Insights
+  ↓
+Strategic Recommendations
+```
+
+The project demonstrates practical skills in:
+
+* Data Analytics
+* Business Intelligence
+* SQL Development
+* Python Analytics
+* Data Visualization
+* Data Modeling
+* DAX
+* Customer Analytics
+* RFM Segmentation
+* Dashboard Engineering
+* Business Storytelling
+* Strategic Decision Support
+
 
 # Future Enhancements
 
-- Tableau Dashboard Development
-- Sales Forecasting
-- Customer Churn Prediction
-- Market Basket Analysis
-- Recommendation System
-- Interactive Web Deployment
-- Power BI Service Publishing
+The project can be extended with additional analytical capabilities, including:
+
+### Customer Analytics
+
+* Customer cohort analysis
+* Retention rate analysis
+* Customer lifetime value modeling
+* Churn prediction
+
+### Product Analytics
+
+* Product demand forecasting
+* Product recommendation systems
+* Market basket analysis
+* Cross-selling analysis
+
+### Advanced Analytics
+
+* Revenue forecasting
+* Time-series forecasting
+* Customer churn prediction
+* Machine learning-based customer segmentation
+
+### Review Analytics
+
+* Natural Language Processing (NLP)
+* Sentiment analysis
+* Review topic modeling
+* Relationship between review sentiment and repeat purchases
+
+### Application Development
+
+* Streamlit analytics application
+* Cloud-based Business Intelligence solution
+* Automated data pipelines
+* Scheduled dashboard data refreshes
+
+---
+
+# Conclusion
+
+This project demonstrates an end-to-end approach to transforming raw e-commerce data into actionable business intelligence.
+
+Starting with a relational dataset, the analysis progressed through:
+
+1. Data cleaning and validation
+2. SQL-based business analysis
+3. Python exploratory data analysis
+4. Customer and product segmentation
+5. Excel analysis
+6. Power BI data modeling and dashboard development
+7. Tableau analytical visualization
+8. Business insights and strategic recommendations
+
+The analysis revealed several important business opportunities, including:
+
+* improving customer retention;
+* increasing repeat purchases;
+* investing in high-performing geographic markets;
+* expanding high-performing product categories;
+* improving logistics performance;
+* increasing customer value through cross-selling.
+
+The project demonstrates that effective analytics is not simply about producing charts or calculating metrics.
+
+The complete analytical process is:
+
+> **Data → Analysis → Insight → Decision**
+
+---
+
+# Portfolio Value
+
+This project demonstrates practical experience in:
+
+* Data Analytics
+* Business Intelligence
+* SQL
+* Python
+* Microsoft Excel
+* Power BI
+* Tableau
+* Data Cleaning
+* Data Modeling
+* DAX
+* Exploratory Data Analysis
+* Customer Analytics
+* RFM Segmentation
+* Product Analytics
+* Logistics Analytics
+* Dashboard Development
+* Data Visualization
+* Business Storytelling
+* Strategic Decision Support
 
 ---
 
 # Author
 
-**Abe Temitope Moses**
+## Abe Temitope Moses
 
-**Data Analyst | Business Intelligence Developer**
+**Freelance Data Analyst | Business Intelligence Analyst | Data Science Learner**
 
-Bethrass Solution Limited
+Founder — **Bethrass Solution Limited**
 
-### Connect with Me
+### Technical Skills
 
-- LinkedIn: https://www.linkedin.com/in/abelytics
-- GitHub: https://github.com/abe-temitope
-- Tableau Public: https://public.tableau.com/app/profile/abelytics
-- Website: https://sites.google.com/view/abelytics
+* SQL
+* Python
+* Excel
+* Power BI
+* Tableau
+* Data Cleaning
+* Data Visualization
+* Business Intelligence
+* Customer Analytics
 
----
+### Connect With Me
 
-# License
-
-This project is intended for educational, portfolio, and demonstration purposes.
-
----
-
-# Acknowledgements
-
-Dataset provided by **Olist** and made publicly available through Kaggle for educational and analytical purposes.
+* LinkedIn: [Abe Temitope Moses](https://www.linkedin.com/in/abelytics)
+* GitHub: [abe-temitope](https://github.com/abe-temitope)
+* Website: [Bethrass Solution Limited](https://sites.google.com/view/abelyticsviz)
+* Tableau Public: [Abelytics](https://public.tableau.com/app/profile/abelytics)
